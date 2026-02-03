@@ -1,0 +1,14 @@
+# Compiled class files
+bin/
+*.class
+
+# Eclipse (keep .project/.classpath for import; ignore settings)
+.settings/
+
+# OS
+.DS_Store
+
+# IDE
+*.swp
+*.swo
+*~

@@ -1,0 +1,7 @@
+.git
+.gitignore
+.dockerignore
+build_docker.sh
+run_docker.sh
+*.md
+.DS_Store
